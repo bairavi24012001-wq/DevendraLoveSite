@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Funny Memories ❤️</title>
+<style>
+body {text-align:center;font-family:Arial;background:#ffc0cb;overflow:hidden;}
+h1{margin-top:50px;}
+button{padding:15px 25px;font-size:18px;border-radius:8px;border:none;background:#ff4d6d;color:white;cursor:pointer;}
+img{width:300px;border-radius:10px;margin:20px;}
+.heart{position:absolute;color:red;font-size:20px;animation:float 5s linear infinite;}
+@keyframes float{0%{transform:translateY(0);}100%{transform:translateY(-800px);}}
+</style>
+</head>
+<body>
+<h1>All Our Fun Moments 😄</h1>
+<p>All the silly and unforgettable moments we shared…</p>
+<img src="Private 3.jfif" alt="Memory 2">
+<br>
+<button onclick="location.href='love.html'">Next ➡️</button>
+
+<script>
+function createHeart(){var heart=document.createElement('div');heart.className='heart';heart.style.left=Math.random()*window.innerWidth+'px';heart.innerHTML='❤️';document.body.appendChild(heart);setTimeout(()=>{heart.remove();},5000);}
+setInterval(createHeart,500);
+</script>
+</body>
+</html>
